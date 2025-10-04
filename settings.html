@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassMe - Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="notch"></div>
+        <div class="screen">
+            <div class="app-bar">
+                <a href="index.html" class="icon">‹ Back</a>
+                <h1>Settings</h1>
+                <span class="icon" style="opacity: 0;"></span> <!-- Placeholder for alignment -->
+            </div>
+            <div class="content">
+                <div class="settings-list">
+                    <!-- Security Section -->
+                    <div class="setting-category">SECURITY</div>
+                    <div class="setting-item" onclick="alert('Navigate to Change Master Key screen...')">
+                        <span>Change Master Key</span>
+                        <span class="action-icon">></span>
+                    </div>
+                    <div class="setting-item">
+                        <span>Enable Biometrics</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="biometrics-toggle" class="toggle-input">
+                            <label for="biometrics-toggle" class="toggle-label"></label>
+                        </div>
+                    </div>
+
+                    <!-- Data Management Section -->
+                    <div class="setting-category">DATA MANAGEMENT</div>
+                    <div class="setting-item" onclick="alert('Starting vault export...')">
+                        <span>Export Vault</span>
+                        <span class="action-icon">></span>
+                    </div>
+                    <div class="setting-item" onclick="alert('Opening file picker to import vault...')">
+                        <span>Import Vault</span>
+                        <span class="action-icon">></span>
+                    </div>
+
+                    <!-- Danger Zone Section -->
+                    <div class="danger-zone">
+                        <div class="setting-category">DANGER ZONE</div>
+                        <button id="delete-vault-btn" class="btn btn-danger">Delete Vault</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

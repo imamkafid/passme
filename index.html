@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassMe - My Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="notch"></div>
+        <div class="screen">
+            <div class="app-bar">
+                <h1>My Vault</h1>
+                <span id="logout-btn" class="icon">🚪</span>
+            </div>
+            <div class="content">
+                <input type="search" class="search-bar" placeholder="Search accounts...">
+                <ul class="account-list">
+                    <li class="account-item" onclick="window.location.href='form.html?mode=edit'">
+                        <span class="icon">✉️</span>
+                        <div class="account-info">
+                            <h3>Gmail</h3>
+                            <p>example@gmail.com</p>
+                        </div>
+                    </li>
+                    <li class="account-item" onclick="window.location.href='form.html?mode=edit'">
+                        <span class="icon">💻</span>
+                        <div class="account-info">
+                            <h3>GitHub</h3>
+                            <p>my-username</p>
+                        </div>
+                    </li>
+                    <li class="account-item" onclick="window.location.href='form.html?mode=edit'">
+                        <span class="icon">🐦</span>
+                        <div class="account-info">
+                           <h3>Twitter (X)</h3>
+                           <p>@mytwitterhandle</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <a href="form.html" class="fab">+</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

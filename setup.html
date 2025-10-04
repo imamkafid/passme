@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassMe - Create Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="notch"></div>
+        <div class="screen">
+            <div class="content center-content">
+                <div class="logo">🔐</div>
+                <h2>Create Your Vault</h2>
+                <p>Set a strong Master Key to secure all your passwords. This key cannot be recovered if you forget it.</p>
+                
+                <form id="setup-form" style="width: 90%;">
+                    <div class="input-group">
+                        <label for="masterKey">Master Key</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="masterKey" required>
+                            <span class="toggle-password">👁️</span>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="confirmKey">Confirm Master Key</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="confirmKey" required>
+                            <span class="toggle-password">👁️</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Create Vault</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
